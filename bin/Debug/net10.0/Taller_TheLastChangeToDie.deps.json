@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Taller_TheLastChangeToDie/1.0.0": {
+        "runtime": {
+          "Taller_TheLastChangeToDie.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Taller_TheLastChangeToDie/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
